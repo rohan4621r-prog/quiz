@@ -1,0 +1,19 @@
+3
+What does CPU stand for?
+Central Process Unit
+Central Processing Unit
+Computer Personal Unit
+Core Processing Unit
+2
+Which symbol is used for single-line comments in C?
+##
+//
+**
+$$
+2
+What is the size of int in C (32-bit system)?
+1 byte
+2 bytes
+4 bytes
+8 bytes
+3
